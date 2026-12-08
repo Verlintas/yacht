@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:42:21.680Z",
+  "generatedAt": "2026-12-08T15:15:25.084Z",
   "projects": {
     "Verlintas/BetterAIChat": {
       "repo": "Verlintas/BetterAIChat",
@@ -551,6 +551,35 @@
       "filesOver2k": 5,
       "filesOver5k": 0,
       "filesOver10k": 0
+    },
+    "Verlintas/Syna": {
+      "repo": "Verlintas/Syna",
+      "measuredAt": "2026-12-08",
+      "commits": 100,
+      "versions": 6,
+      "createdAt": "2026-12-02",
+      "pushedAt": "2026-12-08",
+      "stars": 0,
+      "license": true,
+      "loc": 206919,
+      "chars": 7796338,
+      "files": 459,
+      "tests": 1313,
+      "assertions": 6932,
+      "ci": 4,
+      "ciRunsTests": true,
+      "readme": 11111,
+      "changelog": true,
+      "contributing": true,
+      "docs": 61,
+      "hasLicense": true,
+      "largest": {
+        "path": "android/app/src/main/java/com/syna/app/data/SynaRepository.kt",
+        "lines": 11292
+      },
+      "filesOver2k": 16,
+      "filesOver5k": 4,
+      "filesOver10k": 1
     }
   }
 }
